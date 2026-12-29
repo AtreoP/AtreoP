@@ -1,6 +1,6 @@
 # Hi, I'm Atreo Pramanick 👋
 
-A CSE graduate from SRM IST focused on Machine Learning, Deep Learning, and Automation. 
+A CSE graduate focused on Machine Learning, Deep Learning, and Automation. 
 
 ## Experience
 
